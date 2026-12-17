@@ -1,0 +1,387 @@
+2026-12-10 07:33:37,561 | INFO | Environmental Justice Screening
+2026-12-10 07:33:37,561 | INFO | Project root: <PROJECT_ROOT>
+2026-12-10 07:33:37,614 | INFO | Working geodatabase: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb
+2026-12-10 07:33:37,614 | INFO | All required input datasets and fields validated.
+2026-12-10 07:33:37,615 | INFO | All output folders are ready.
+2026-12-10 07:33:37,615 | INFO | Safe rerun configuration completed.
+2026-12-10 07:33:37,615 | INFO | Project initialization completed successfully.
+2026-12-10 07:33:37,764 | INFO | Harris County Census Tracts: 1115
+2026-12-10 07:33:37,832 | INFO | Existing Harris County feature class found.
+2026-12-10 07:33:37,931 | INFO | Extracted tract count verified: 1115
+2026-12-10 07:33:37,982 | INFO | GEOID validation passed. Unique GEOIDs: 1115
+2026-12-10 07:33:38,146 | INFO | Projected Census Tracts: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_Census_Tracts_2024_Projected
+2026-12-10 07:33:38,146 | INFO | Projected tract count: 1115
+2026-12-10 07:33:38,169 | INFO | Spatial dataset GEOID consistency verified.
+2026-12-10 07:33:38,169 | INFO | Spatial dataset rerun validation completed.
+2026-12-10 07:33:38,169 | INFO | Study Area: Harris County, Texas
+2026-12-10 07:33:38,169 | INFO | Data Year: 2024
+2026-12-10 07:33:38,169 | INFO | Extracted Census Tracts: 1115
+2026-12-10 07:33:38,169 | INFO | Unique GEOIDs: 1115
+2026-12-10 07:33:38,169 | INFO | Missing GEOIDs: 0
+2026-12-10 07:33:38,169 | INFO | Invalid GEOIDs: 0
+2026-12-10 07:33:38,169 | INFO | Duplicate GEOIDs: 0
+2026-12-10 07:33:38,169 | INFO | Projected Census Tracts: 1115
+2026-12-10 07:33:38,169 | INFO | Coordinate System: NAD_1983_UTM_Zone_15N
+2026-12-10 07:33:38,170 | INFO | WKID: 26915
+2026-12-10 07:33:38,170 | INFO | Linear Unit: Meter
+2026-12-10 07:33:38,170 | INFO | GEOID Consistency: PASS
+2026-12-10 07:33:38,170 | INFO | S3.03 Census Tract spatial processing completed.
+2026-12-10 07:33:38,262 | INFO | [PASS] Poverty: 120 columns; 1 metadata row excluded; 1115 data records.
+2026-12-10 07:33:38,267 | INFO | [PASS] Education: 53 columns; 1 metadata row excluded; 1115 data records.
+2026-12-10 07:33:38,271 | INFO | [PASS] Language: 31 columns; 1 metadata row excluded; 1115 data records.
+2026-12-10 07:33:38,274 | INFO | [PASS] Rent Burden: 25 columns; 1 metadata row excluded; 1115 data records.
+2026-12-10 07:33:38,274 | INFO | S3.04.01 ACS CSV structure inspection completed.
+2026-12-10 07:33:38,290 | INFO | Poverty: 1115 unique GEOIDs; 0 missing; 0 invalid; 0 duplicate; 1115 matched; 0 unmatched tracts; 0 unexpected GEOIDs.
+2026-12-10 07:33:38,290 | INFO | [PASS] Poverty: GEOID matching verified.
+2026-12-10 07:33:38,299 | INFO | Education: 1115 unique GEOIDs; 0 missing; 0 invalid; 0 duplicate; 1115 matched; 0 unmatched tracts; 0 unexpected GEOIDs.
+2026-12-10 07:33:38,299 | INFO | [PASS] Education: GEOID matching verified.
+2026-12-10 07:33:38,305 | INFO | Language: 1115 unique GEOIDs; 0 missing; 0 invalid; 0 duplicate; 1115 matched; 0 unmatched tracts; 0 unexpected GEOIDs.
+2026-12-10 07:33:38,305 | INFO | [PASS] Language: GEOID matching verified.
+2026-12-10 07:33:38,310 | INFO | Rent Burden: 1115 unique GEOIDs; 0 missing; 0 invalid; 0 duplicate; 1115 matched; 0 unmatched tracts; 0 unexpected GEOIDs.
+2026-12-10 07:33:38,311 | INFO | [PASS] Rent Burden: GEOID matching verified.
+2026-12-10 07:33:38,311 | INFO | S3.04.02 ACS GEOID standardization and matching completed.
+2026-12-10 07:33:38,311 | WARNING | Poverty GEOID 48201324102: zero_denominator
+2026-12-10 07:33:38,311 | WARNING | Poverty GEOID 48201340201: zero_denominator
+2026-12-10 07:33:38,311 | WARNING | Poverty GEOID 48201343601: zero_denominator
+2026-12-10 07:33:38,312 | WARNING | Poverty GEOID 48201980100: zero_denominator
+2026-12-10 07:33:38,312 | WARNING | Poverty GEOID 48201980400: zero_denominator
+2026-12-10 07:33:38,313 | INFO | Total poverty records: 1115
+2026-12-10 07:33:38,313 | INFO | Valid Poverty Rates: 1110
+2026-12-10 07:33:38,313 | INFO | Missing population values: 0
+2026-12-10 07:33:38,313 | INFO | Zero denominators: 5
+2026-12-10 07:33:38,313 | INFO | Invalid population values: 0
+2026-12-10 07:33:38,313 | INFO | Null Poverty Rates: 5
+2026-12-10 07:33:38,313 | INFO | Minimum Poverty Rate (%): 0.0000
+2026-12-10 07:33:38,313 | INFO | Maximum Poverty Rate (%): 78.0793
+2026-12-10 07:33:38,313 | INFO | S3.04.03 Poverty indicator calculation completed.
+2026-12-10 07:33:38,316 | WARNING | Education GEOID 48201324102: zero_denominator
+2026-12-10 07:33:38,317 | WARNING | Education GEOID 48201340201: zero_denominator
+2026-12-10 07:33:38,317 | WARNING | Education GEOID 48201343601: zero_denominator
+2026-12-10 07:33:38,323 | WARNING | Education GEOID 48201980100: zero_denominator
+2026-12-10 07:33:38,323 | INFO | Total education records: 1115
+2026-12-10 07:33:38,323 | INFO | Valid Education Rates: 1111
+2026-12-10 07:33:38,324 | INFO | Missing population values: 0
+2026-12-10 07:33:38,324 | INFO | Zero denominators: 4
+2026-12-10 07:33:38,324 | INFO | Invalid population values: 0
+2026-12-10 07:33:38,324 | INFO | Null Education Rates: 4
+2026-12-10 07:33:38,324 | INFO | Minimum Education Rate (%): 0.0000
+2026-12-10 07:33:38,324 | INFO | Maximum Education Rate (%): 75.8444
+2026-12-10 07:33:38,324 | INFO | S3.04.04 Education indicator calculation completed.
+2026-12-10 07:33:38,325 | WARNING | Language GEOID 48201324102: zero_denominator
+2026-12-10 07:33:38,326 | WARNING | Language GEOID 48201340201: zero_denominator
+2026-12-10 07:33:38,326 | WARNING | Language GEOID 48201343601: zero_denominator
+2026-12-10 07:33:38,328 | WARNING | Language GEOID 48201980100: zero_denominator
+2026-12-10 07:33:38,328 | WARNING | Language GEOID 48201980400: zero_denominator
+2026-12-10 07:33:38,329 | INFO | Total language records: 1115
+2026-12-10 07:33:38,329 | INFO | Valid Language Rates: 1110
+2026-12-10 07:33:38,329 | INFO | Missing household values: 0
+2026-12-10 07:33:38,329 | INFO | Zero denominators: 5
+2026-12-10 07:33:38,329 | INFO | Invalid household values: 0
+2026-12-10 07:33:38,329 | INFO | Null Language Rates: 5
+2026-12-10 07:33:38,329 | INFO | Minimum Language Rate (%): 0.0000
+2026-12-10 07:33:38,329 | INFO | Maximum Language Rate (%): 84.0939
+2026-12-10 07:33:38,329 | INFO | S3.04.05 Language indicator calculation completed.
+2026-12-10 07:33:38,331 | WARNING | Rent Burden GEOID 48201324102: zero_denominator
+2026-12-10 07:33:38,331 | WARNING | Rent Burden GEOID 48201340201: zero_denominator
+2026-12-10 07:33:38,331 | WARNING | Rent Burden GEOID 48201340400: zero_denominator
+2026-12-10 07:33:38,331 | WARNING | Rent Burden GEOID 48201342801: zero_denominator
+2026-12-10 07:33:38,331 | WARNING | Rent Burden GEOID 48201343601: zero_denominator
+2026-12-10 07:33:38,332 | WARNING | Rent Burden GEOID 48201430300: zero_denominator
+2026-12-10 07:33:38,333 | WARNING | Rent Burden GEOID 48201554002: zero_denominator
+2026-12-10 07:33:38,334 | WARNING | Rent Burden GEOID 48201980100: zero_denominator
+2026-12-10 07:33:38,334 | WARNING | Rent Burden GEOID 48201980400: zero_denominator
+2026-12-10 07:33:38,334 | INFO | Total rent burden records: 1115
+2026-12-10 07:33:38,334 | INFO | Valid Rent Burden Rates: 1106
+2026-12-10 07:33:38,334 | INFO | Missing household values: 0
+2026-12-10 07:33:38,334 | INFO | Zero denominators: 9
+2026-12-10 07:33:38,334 | INFO | Invalid household values: 0
+2026-12-10 07:33:38,334 | INFO | Null Rent Burden Rates: 9
+2026-12-10 07:33:38,334 | INFO | Minimum Rent Burden Rate (%): 0.0000
+2026-12-10 07:33:38,334 | INFO | Maximum Rent Burden Rate (%): 100.0000
+2026-12-10 07:33:38,334 | INFO | S3.04.06 Rent Burden indicator calculation completed.
+2026-12-10 07:33:38,335 | WARNING | Incomplete GEOID 48201324102: Poverty, Education, Language, Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201340201: Poverty, Education, Language, Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201340400: Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201342801: Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201343601: Poverty, Education, Language, Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201430300: Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201554002: Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201980100: Poverty, Education, Language, Rent Burden
+2026-12-10 07:33:38,336 | WARNING | Incomplete GEOID 48201980400: Poverty, Language, Rent Burden
+2026-12-10 07:33:38,336 | INFO | Total combined records: 1115
+2026-12-10 07:33:38,336 | INFO | Complete indicator records: 1106
+2026-12-10 07:33:38,336 | INFO | Incomplete indicator records: 9
+2026-12-10 07:33:38,336 | INFO | Tracts with 0 valid indicators: 4
+2026-12-10 07:33:38,337 | INFO | Tracts with 1 valid indicators: 1
+2026-12-10 07:33:38,337 | INFO | Tracts with 2 valid indicators: 0
+2026-12-10 07:33:38,337 | INFO | Tracts with 3 valid indicators: 4
+2026-12-10 07:33:38,337 | INFO | Tracts with 4 valid indicators: 1106
+2026-12-10 07:33:38,337 | INFO | S3.04.07 Combined socioeconomic indicator validation completed.
+2026-12-10 07:33:38,506 | INFO | S3.05.01 Socioeconomic geodatabase table creation completed: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Socioeconomic_Indicators_2024
+2026-12-10 07:33:38,523 | INFO | S3.05.02 Socioeconomic indicator data insertion completed: 1115 records
+2026-12-10 07:33:38,526 | INFO | Unique table GEOIDs: 1115
+2026-12-10 07:33:38,526 | INFO | Missing spatial GEOIDs: 0
+2026-12-10 07:33:38,527 | INFO | Unexpected table GEOIDs: 0
+2026-12-10 07:33:38,527 | INFO | Duplicate GEOIDs: 0
+2026-12-10 07:33:38,527 | INFO | Invalid indicator values: 0
+2026-12-10 07:33:38,527 | INFO | POV_RATE Null values: 5
+2026-12-10 07:33:38,527 | INFO | EDU_RATE Null values: 4
+2026-12-10 07:33:38,527 | INFO | LANG_RATE Null values: 5
+2026-12-10 07:33:38,527 | INFO | RENT_RATE Null values: 9
+2026-12-10 07:33:38,527 | INFO | Total Null indicator values: 23
+2026-12-10 07:33:38,527 | INFO | Complete records: 1106
+2026-12-10 07:33:38,527 | INFO | Incomplete records: 9
+2026-12-10 07:33:38,527 | INFO | Inconsistent completeness flags: 0
+2026-12-10 07:33:38,527 | INFO | S3.05.03 Socioeconomic table quality assurance completed.
+2026-12-10 07:33:38,639 | INFO | Joined Census Tracts: 1115
+2026-12-10 07:33:38,640 | INFO | Matched GEOIDs: 1115
+2026-12-10 07:33:38,640 | INFO | Unmatched GEOIDs: 0
+2026-12-10 07:33:38,640 | INFO | Transferred indicator and flag fields: 6
+2026-12-10 07:33:38,640 | INFO | Complete records: 1106
+2026-12-10 07:33:38,640 | INFO | Incomplete records: 9
+2026-12-10 07:33:38,640 | INFO | S3.05.04 GEOID-based attribute join completed: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_Socioeconomic_2024
+2026-12-10 07:33:39,048 | INFO | Verified joined GEOIDs: 1115
+2026-12-10 07:33:39,048 | INFO | Geometry mismatches: 0
+2026-12-10 07:33:39,048 | INFO | Attribute mismatches: 0
+2026-12-10 07:33:39,049 | INFO | Missing or unexpected GEOIDs: 0
+2026-12-10 07:33:39,049 | INFO | Duplicate GEOIDs: 0
+2026-12-10 07:33:39,049 | INFO | Total Null indicator values: 23
+2026-12-10 07:33:39,049 | INFO | Complete records: 1106
+2026-12-10 07:33:39,049 | INFO | Incomplete records: 9
+2026-12-10 07:33:39,049 | INFO | S3.05.05 Post-join quality assurance completed.
+2026-12-10 07:33:39,054 | INFO | Total Census Tracts: 1115
+2026-12-10 07:33:39,054 | INFO | Eligible complete-case tracts: 1106
+2026-12-10 07:33:39,054 | INFO | Excluded incomplete tracts: 9
+2026-12-10 07:33:39,054 | INFO | Eligible indicator values: 4424
+2026-12-10 07:33:39,055 | INFO | Null values in reference population: 0
+2026-12-10 07:33:39,055 | INFO | Reference population coverage (%): 99.1928
+2026-12-10 07:33:39,055 | INFO | S3.06.01 Complete-case reference population preparation completed.
+2026-12-10 07:33:39,056 | INFO | [PASS] POV_RATE: 1106 valid percentiles; minimum=0.0905; maximum=100.0000; mean=50.0000
+2026-12-10 07:33:39,057 | INFO | [PASS] EDU_RATE: 1106 valid percentiles; minimum=1.0407; maximum=100.0000; mean=50.0000
+2026-12-10 07:33:39,057 | INFO | [PASS] LANG_RATE: 1106 valid percentiles; minimum=2.9864; maximum=100.0000; mean=50.0000
+2026-12-10 07:33:39,058 | INFO | [PASS] RENT_RATE: 1106 valid percentiles; minimum=0.6335; maximum=99.1855; mean=50.0000
+2026-12-10 07:33:39,059 | INFO | Normalized complete-case tracts: 1106
+2026-12-10 07:33:39,059 | INFO | Excluded incomplete tracts: 9
+2026-12-10 07:33:39,059 | INFO | Valid percentile scores: 4424
+2026-12-10 07:33:39,059 | INFO | Null percentile scores: 36
+2026-12-10 07:33:39,059 | INFO | S3.06.02 Percentile rank normalization completed.
+2026-12-10 07:33:39,060 | INFO | Total SVI records: 1115
+2026-12-10 07:33:39,060 | INFO | Valid SVI scores: 1106
+2026-12-10 07:33:39,060 | INFO | Null SVI scores: 9
+2026-12-10 07:33:39,060 | INFO | Indicator weight (%): 25
+2026-12-10 07:33:39,060 | INFO | Minimum SVI: 1.1878
+2026-12-10 07:33:39,060 | INFO | Maximum SVI: 96.2896
+2026-12-10 07:33:39,060 | INFO | Mean SVI: 50.0000
+2026-12-10 07:33:39,060 | INFO | S3.06.03 Equal-weight SVI calculation completed.
+2026-12-10 07:33:39,061 | INFO | Quantile method: linear interpolation (n-1).
+2026-12-10 07:33:39,061 | INFO | Q20: 28.86877828
+2026-12-10 07:33:39,061 | INFO | Q40: 41.96832579
+2026-12-10 07:33:39,061 | INFO | Q60: 58.39366516
+2026-12-10 07:33:39,061 | INFO | Q80: 71.92307692
+2026-12-10 07:33:39,061 | INFO | Class 1 (Very Low): 222
+2026-12-10 07:33:39,061 | INFO | Class 2 (Low): 221
+2026-12-10 07:33:39,061 | INFO | Class 3 (Moderate): 221
+2026-12-10 07:33:39,061 | INFO | Class 4 (High): 221
+2026-12-10 07:33:39,061 | INFO | Class 5 (Very High): 221
+2026-12-10 07:33:39,061 | INFO | Classified tracts: 1106; Null SVI classes: 9
+2026-12-10 07:33:39,061 | INFO | S3.06.04 SVI vulnerability classification completed.
+2026-12-10 07:33:39,062 | INFO | POV_RATE: raw minimum=0.0000; raw maximum=78.0793
+2026-12-10 07:33:39,062 | INFO | EDU_RATE: raw minimum=0.0000; raw maximum=75.8444
+2026-12-10 07:33:39,062 | INFO | LANG_RATE: raw minimum=0.0000; raw maximum=84.0939
+2026-12-10 07:33:39,063 | INFO | RENT_RATE: raw minimum=0.0000; raw maximum=100.0000
+2026-12-10 07:33:39,065 | INFO | Valid Min-Max SVI scores: 1106
+2026-12-10 07:33:39,065 | INFO | Null Min-Max SVI scores: 9
+2026-12-10 07:33:39,065 | INFO | Minimum Min-Max SVI: 0.0000
+2026-12-10 07:33:39,065 | INFO | Maximum Min-Max SVI: 80.0740
+2026-12-10 07:33:39,065 | INFO | Mean Min-Max SVI: 29.3451
+2026-12-10 07:33:39,065 | INFO | Mean absolute SVI difference: 20.6774
+2026-12-10 07:33:39,066 | INFO | Spearman rank correlation: 0.982505
+2026-12-10 07:33:39,066 | INFO | Unchanged vulnerability classes: 928
+2026-12-10 07:33:39,066 | INFO | Changed vulnerability classes: 178
+2026-12-10 07:33:39,066 | INFO | Class agreement (%): 83.9060
+2026-12-10 07:33:39,066 | INFO | Primary Very High tracts: 221
+2026-12-10 07:33:39,066 | INFO | Min-Max Very High tracts: 221
+2026-12-10 07:33:39,066 | INFO | Shared Very High tracts: 201
+2026-12-10 07:33:39,066 | INFO | Primary Very High retained (%): 90.9502
+2026-12-10 07:33:39,066 | INFO | S3.06.05 Min-Max sensitivity analysis completed.
+2026-12-10 07:33:39,584 | INFO | SVI spatial output: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_SVI_2024
+2026-12-10 07:33:39,584 | INFO | Output Census Tracts: 1115
+2026-12-10 07:33:39,584 | INFO | New SVI fields: 14
+2026-12-10 07:33:39,584 | INFO | Valid SVI scores: 1106
+2026-12-10 07:33:39,584 | INFO | Null SVI scores: 9
+2026-12-10 07:33:39,584 | INFO | S3.06.06 SVI spatial output creation completed.
+2026-12-10 07:33:40,059 | INFO | Verified Census Tracts: 1115
+2026-12-10 07:33:40,059 | INFO | Valid SVI records: 1106
+2026-12-10 07:33:40,059 | INFO | Excluded incomplete records: 9
+2026-12-10 07:33:40,059 | INFO | Null derived SVI values: 126
+2026-12-10 07:33:40,059 | INFO | Mean primary SVI: 50.0000
+2026-12-10 07:33:40,059 | INFO | Mean absolute SVI difference: 20.6774
+2026-12-10 07:33:40,060 | INFO | Primary class counts: {1: 222, 2: 221, 3: 221, 4: 221, 5: 221}
+2026-12-10 07:33:40,060 | INFO | Alternative class counts: {1: 222, 2: 221, 3: 221, 4: 221, 5: 221}
+2026-12-10 07:33:40,060 | INFO | Changed vulnerability classes: 178
+2026-12-10 07:33:40,060 | INFO | Shared Very High tracts: 201
+2026-12-10 07:33:40,060 | INFO | Formula, classification and sensitivity mismatches: 0
+2026-12-10 07:33:40,060 | INFO | S3.06.07 Final SVI quality assurance completed.
+2026-12-10 07:33:40,060 | INFO | S3.07.01 TRI CSV structure inspection started.
+2026-12-10 07:33:40,228 | INFO | TRI CSV columns: 122
+2026-12-10 07:33:40,228 | INFO | TRI reporting records: 9536
+2026-12-10 07:33:40,228 | INFO | Unique Texas facility IDs: 1950
+2026-12-10 07:33:40,228 | INFO | Reported Harris County records: 2186
+2026-12-10 07:33:40,229 | INFO | Reported Harris County unique IDs: 361
+2026-12-10 07:33:40,229 | INFO | Reporting year counts: {'2024': 9536}
+2026-12-10 07:33:40,229 | INFO | State counts: {'TX': 9536}
+2026-12-10 07:33:40,229 | INFO | Horizontal datum counts: {'(blank)': 9536}
+2026-12-10 07:33:40,229 | INFO | Blank required-field values: {'REPORT_YEAR': 0, 'TRI_ID': 0, 'FRS_ID': 142, 'FAC_NAME': 0, 'ADDRESS': 0, 'CITY': 0, 'COUNTY': 0, 'STATE': 0, 'LATITUDE': 0, 'LONGITUDE': 0, 'SRC_DATUM': 9536}
+2026-12-10 07:33:40,229 | WARNING | TRI horizontal datum is missing for some or all records; WGS84 remains an unconfirmed working assumption.
+2026-12-10 07:33:40,229 | INFO | S3.07.01 TRI CSV structure inspection completed.
+2026-12-10 07:33:40,229 | INFO | S3.07.02 TRI reporting year and facility ID validation started.
+2026-12-10 07:33:40,344 | INFO | Valid 2024 Texas reporting records: 9536
+2026-12-10 07:33:40,344 | INFO | Invalid year/state/ID records: 0
+2026-12-10 07:33:40,344 | INFO | Validated unique TRI IDs: 1950
+2026-12-10 07:33:40,345 | INFO | IDs with one reporting record: 675
+2026-12-10 07:33:40,345 | INFO | IDs with multiple reporting records: 1275
+2026-12-10 07:33:40,345 | INFO | Records beyond one per ID: 7586
+2026-12-10 07:33:40,345 | INFO | Maximum reporting records per ID: 196
+2026-12-10 07:33:40,345 | INFO | S3.07.02 TRI reporting year and facility ID validation completed.
+2026-12-10 07:33:40,345 | INFO | S3.07.03 TRI coordinate and datum validation started.
+2026-12-10 07:33:40,464 | INFO | Valid TRI coordinate records: 9536
+2026-12-10 07:33:40,464 | INFO | Invalid TRI coordinate records: 0
+2026-12-10 07:33:40,464 | INFO | TRI IDs with valid coordinates: 1950
+2026-12-10 07:33:40,464 | INFO | TRI IDs with conflicting coordinates: 0
+2026-12-10 07:33:40,464 | INFO | Latitude range: (25.901733, 36.37777)
+2026-12-10 07:33:40,464 | INFO | Longitude range: (-106.595587, -93.724106)
+2026-12-10 07:33:40,464 | INFO | TRI coordinate datum counts: {'(blank)': 9536}
+2026-12-10 07:33:40,465 | WARNING | TRI input CRS EPSG:4326 is an unconfirmed working assumption.
+2026-12-10 07:33:40,465 | INFO | S3.07.03 TRI coordinate and datum validation completed.
+2026-12-10 07:33:40,465 | INFO | S3.07.04 TRI facility deduplication started.
+2026-12-10 07:33:40,587 | INFO | Input TRI reporting records: 9536
+2026-12-10 07:33:40,588 | INFO | Unique Texas facilities retained: 1950
+2026-12-10 07:33:40,588 | INFO | Additional reporting records collapsed: 7586
+2026-12-10 07:33:40,588 | INFO | Reported Harris County facilities retained: 361
+2026-12-10 07:33:40,588 | INFO | Unique facilities with missing FRS ID: 69
+2026-12-10 07:33:40,588 | INFO | Conflicting facility metadata pairs: 0
+2026-12-10 07:33:40,588 | INFO | S3.07.04 TRI facility deduplication completed.
+2026-12-10 07:33:40,588 | INFO | S3.07.05 geographic point generation started.
+2026-12-10 07:33:40,743 | INFO | TRI geographic point output: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\TRI_TX_Points_2024
+2026-12-10 07:33:40,743 | INFO | TRI geographic point count: 1950
+2026-12-10 07:33:40,743 | INFO | TRI geographic CRS WKID: 4326
+2026-12-10 07:33:40,743 | INFO | TRI source datum assumed: True
+2026-12-10 07:33:40,743 | INFO | TRI point output action: Verified existing
+2026-12-10 07:33:40,743 | INFO | S3.07.05 TRI geographic point generation completed.
+2026-12-10 07:33:40,743 | INFO | S3.07.06 spatial projection started.
+2026-12-10 07:33:40,769 | INFO | TRI transformation candidates: ['WGS_1984_(ITRF00)_To_NAD_1983', 'NAD_1983_To_WGS_1984_5', 'NAD_1983_To_WGS_1984_4', 'NAD_1983_To_WGS_1984_1', 'NAD_1983_To_WGS_1984_east_Texas_38', 'NAD_1983_To_WGS_1984_west_Texas_39', 'NAD_1983_To_WGS_1984_Oklahoma_34', 'NAD_1983_To_WGS_1984_New_Mexico_30', 'WGS_1984_(ITRF08)_To_NAD_1983_2011 + NAD83_to_NAD83(2011)_1', 'WGS_1984_(ITRF00)_To_NAD_1983_2011 + NAD83_to_NAD83(2011)_1', 'NAD_1983_(2011)_to_WGS_1984_1 + NAD83_to_NAD83(2011)_1', 'NAD_1983_To_WGS_1984_Arkansas_12', 'NAD_1983_To_WGS_1984_Louisiana_23', 'NAD_1983_To_WGS_1984_Missouri_15', 'NAD_1927_To_WGS_1984_79_CONUS + NAD_1927_To_NAD_1983_NADCON', 'NAD_1927_To_WGS_1984_6 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1927_To_WGS_1984_4 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1927_To_WGS_1984_18 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_East_Texas', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_East_Texas', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_East_Texas', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_East_Texas', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_West_Texas', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_West_Texas', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_West_Texas', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_West_Texas', 'NAD_1927_To_WGS_1984_5 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_Oklahoma', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_Oklahoma', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_Oklahoma', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_Oklahoma', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_New_Mexico', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_New_Mexico', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_New_Mexico', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_New_Mexico', 'NAD_1927_To_WGS_1984_84 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1927_To_WGS_1984_82 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1927_To_WGS_1984_81 + NAD_1927_To_NAD_1983_NADCON', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_Arkansas', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_Arkansas', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_Arkansas', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_Arkansas', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_Louisiana', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_Louisiana', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_Louisiana', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_Louisiana', 'NAD_1983_HARN_To_WGS_1984_2 + NAD_1983_To_HARN_Missouri', 'NAD_1983_HARN_To_WGS_1984_3 + NAD_1983_To_HARN_Missouri', 'WGS_1984_(ITRF00)_To_NAD_1983_HARN + NAD_1983_To_HARN_Missouri', 'NAD_1983_HARN_To_WGS_1984 + NAD_1983_To_HARN_Missouri']; selected: WGS_1984_(ITRF00)_To_NAD_1983
+2026-12-10 07:33:41,019 | INFO | TRI projected output: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\TRI_TX_Points_2024_Projected
+2026-12-10 07:33:41,019 | INFO | TRI projected point count: 1950
+2026-12-10 07:33:41,019 | INFO | TRI projected CRS WKID: 26915
+2026-12-10 07:33:41,019 | INFO | TRI projected linear unit: Meter
+2026-12-10 07:33:41,020 | INFO | Maximum projection reconciliation error (m): 7.004424480130685e-05
+2026-12-10 07:33:41,020 | INFO | TRI projected output action: Verified existing
+2026-12-10 07:33:41,020 | WARNING | Texas-wide UTM Zone 15N distance distortion assessment pending.
+2026-12-10 07:33:41,020 | INFO | S3.07.06 TRI spatial projection completed.
+2026-12-10 07:33:41,020 | INFO | S3.07.07 county spatial validation started.
+2026-12-10 07:34:16,337 | INFO | Harris boundary output action: Verified existing
+2026-12-10 07:34:16,337 | INFO | Harris boundary CRS WKID: 26915
+2026-12-10 07:34:16,337 | INFO | Harris boundary symmetric difference (m2): 0.0
+2026-12-10 07:34:16,337 | INFO | Reported Harris facility IDs: 361
+2026-12-10 07:34:16,338 | INFO | Spatial Harris facility IDs: 360
+2026-12-10 07:34:16,338 | INFO | Reported and spatial Harris IDs: 359
+2026-12-10 07:34:16,338 | INFO | Reported Harris only: 2
+2026-12-10 07:34:16,338 | INFO | Spatial Harris only: 1
+2026-12-10 07:34:16,338 | INFO | Boundary-touching facility IDs: 0
+2026-12-10 07:34:16,338 | INFO | Harris TRI subset output action: Verified existing
+2026-12-10 07:34:16,338 | INFO | Texas projected facilities retained: 1950
+2026-12-10 07:34:16,338 | INFO | Reported-only IDs: ['77522CHVRN9500I', '7758WPLTXN1383H']; spatial-only IDs: ['77580DMNDS316SO']; boundary IDs: []
+2026-12-10 07:34:16,338 | INFO | S3.07.07 TRI county spatial validation completed.
+2026-12-10 07:34:16,338 | INFO | S3.07.08 final TRI QA started.
+2026-12-10 07:34:17,402 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_Census_Tracts_2024_Projected): 0
+2026-12-10 07:34:18,671 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_SVI_2024): 0
+2026-12-10 07:34:19,325 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_Boundary): 0
+2026-12-10 07:34:19,988 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\TRI_TX_Points_2024): 0
+2026-12-10 07:34:20,577 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\TRI_TX_Points_2024_Projected): 0
+2026-12-10 07:34:21,163 | INFO | Geometry problems (<PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\TRI_Harris_Points_2024): 0
+2026-12-10 07:34:21,462 | INFO | Unique TRI table count: 1950
+2026-12-10 07:34:21,462 | INFO | Unique TRI table action: Verified existing
+2026-12-10 07:34:21,462 | INFO | Final Texas facility count: 1950
+2026-12-10 07:34:21,462 | INFO | Final spatial Harris facility count: 360
+2026-12-10 07:34:21,462 | INFO | County membership discrepancies: 3
+2026-12-10 07:34:21,462 | INFO | Selected geographic transformation: WGS_1984_(ITRF00)_To_NAD_1983
+2026-12-10 07:34:21,462 | WARNING | Distance distortion QA deferred to S3.08 representative-point analysis; source datum remains unconfirmed.
+2026-12-10 07:34:21,462 | INFO | S3.07.08 final TRI data preparation QA completed.
+2026-12-10 07:34:21,462 | INFO | S3.08.01 tract representative point generation started.
+2026-12-10 07:34:21,693 | INFO | Tract representative point output: <PROJECT_ROOT>\03_Processed_Data\Environmental_Justice_2024.gdb\Harris_Tract_Points
+2026-12-10 07:34:21,693 | INFO | Tract representative point count: 1115
+2026-12-10 07:34:21,693 | INFO | Tract representative point CRS WKID: 26915
+2026-12-10 07:34:21,693 | INFO | Tract representative points inside own polygon: 1115
+2026-12-10 07:34:21,694 | INFO | Tract representative point output action: Verified existing
+2026-12-10 07:34:21,694 | INFO | S3.08.01 tract representative inside point generation completed; points are not population weighted.
+2026-12-10 07:34:21,694 | INFO | S3.08.02 - Planar versus geodesic distance validation
+2026-12-10 07:34:23,056 | INFO | Maximum planar/geodesic absolute difference (m): 4.720816
+2026-12-10 07:34:23,056 | INFO | Maximum relative difference (1 m denominator floor): 0.053750%
+2026-12-10 07:34:23,057 | INFO | Nearest facility identity differences: 0
+2026-12-10 07:34:23,057 | INFO | Planar/geodesic membership differences at 1000 m: 0
+2026-12-10 07:34:23,058 | INFO | Planar/geodesic membership differences at 3000 m: 0
+2026-12-10 07:34:23,059 | INFO | Planar/geodesic membership differences at 5000 m: 3
+2026-12-10 07:34:23,059 | INFO | Threshold discrepancy 5000 m: GEOID=48201431503 TRI_ID=7703WCMPBL95HAR planar=None geodesic=4999.162887086573
+2026-12-10 07:34:23,059 | INFO | Threshold discrepancy 5000 m: GEOID=48201521701 TRI_ID=7704WRGSLT13999 planar=None geodesic=4999.445084774683
+2026-12-10 07:34:23,059 | INFO | Threshold discrepancy 5000 m: GEOID=48201330802 TRI_ID=77045KCDCH12701 planar=None geodesic=4999.435863259873
+2026-12-10 07:34:23,961 | INFO | [PASS] S3.08.02 distance validation completed.
+2026-12-10 07:34:23,961 | INFO | S3.08.03 - Nearest facility distance
+2026-12-10 07:34:24,012 | INFO | Near_Closest: 1115 relationships; Verified existing
+2026-12-10 07:34:24,012 | INFO | [PASS] S3.08.03 nearest facility distance completed.
+2026-12-10 07:34:24,012 | INFO | S3.08.04 - Facility relationships within 5 km
+2026-12-10 07:34:24,065 | INFO | Near_Within_5KM: 6550 relationships; Verified existing
+2026-12-10 07:34:24,065 | INFO | [PASS] S3.08.04 facility relationships completed.
+2026-12-10 07:34:24,069 | INFO | Facility relationship totals (1, 3, 5 km): (184, 2133, 6550)
+2026-12-10 07:34:24,069 | INFO | [PASS] S3.08.05 facility counts completed.
+2026-12-10 07:34:24,071 | INFO | Raw proximity range: 0.0 to 24.357702814721844
+2026-12-10 07:34:24,072 | INFO | Zero raw proximity tracts: 147
+2026-12-10 07:34:24,072 | INFO | Normalized proximity range: 0.06552962298025135 to 1.0
+2026-12-10 07:34:24,072 | INFO | IPI quantile thresholds: [0.2, 0.4, 0.6, 0.8]
+2026-12-10 07:34:24,072 | INFO | IPI class counts: [223, 223, 223, 223, 223]
+2026-12-10 07:34:24,072 | INFO | [PASS] S3.08.06 weighted proximity and classification completed.
+2026-12-10 07:34:24,169 | INFO | Tract_Proximity_Table action: Verified existing
+2026-12-10 07:34:24,169 | INFO | [PASS] S3.08.07 proximity table generation completed.
+2026-12-10 07:34:24,170 | INFO | Final proximity records: 1115
+2026-12-10 07:34:24,170 | INFO | Nearest distance range (km): 0.12842926885206357 to 13.24841426755614
+2026-12-10 07:34:24,170 | INFO | Final nearest relationships: 1115
+2026-12-10 07:34:24,170 | INFO | Final within-5-km relationships: 6550
+2026-12-10 07:34:24,170 | INFO | Final IPI class counts: [223, 223, 223, 223, 223]
+2026-12-10 07:34:24,170 | INFO | [PASS] S3.08.08 Final industrial proximity quality assurance completed.
+2026-12-10 07:34:24,170 | INFO | S3.09.01 - Combined input reconciliation
+2026-12-10 07:34:24,192 | INFO | [PASS] S3.09.01 combined input reconciliation completed.
+2026-12-10 07:34:24,193 | INFO | [PASS] S3.09.02 bivariate and priority classification completed.
+2026-12-10 07:34:24,194 | INFO | EJ score range: 0.0019125161458037156 to 0.8578531564538535
+2026-12-10 07:34:24,194 | INFO | EJ quantile thresholds: [0.06094847965425639, 0.1664963402844911, 0.3019513066930956, 0.47661112780977616]
+2026-12-10 07:34:24,194 | INFO | [PASS] S3.09.03 combined score completed.
+2026-12-10 07:34:24,196 | INFO | Spearman rho (paired valid tracts, descriptive): 0.37323264891737484
+2026-12-10 07:34:24,196 | INFO | [PASS] S3.09.04 descriptive association completed.
+2026-12-10 07:34:24,309 | INFO | Tract_EJ_Table action: Verified existing
+2026-12-10 07:34:24,905 | INFO | Harris_EJ_Final_2024 action: Verified existing
+2026-12-10 07:34:24,905 | INFO | [PASS] S3.09.05 combined outputs completed.
+2026-12-10 07:34:24,906 | INFO | Final combined records: 1115
+2026-12-10 07:34:24,906 | INFO | Valid combined tracts: 1106; insufficient data: 9
+2026-12-10 07:34:24,906 | INFO | Bivariate counts: {'L-L': 265, 'L-M': 84, 'L-H': 94, 'M-L': 81, 'M-M': 38, 'M-H': 102, 'H-L': 97, 'H-M': 100, 'H-H': 245}
+2026-12-10 07:34:24,907 | INFO | EJ class counts: [222, 221, 221, 221, 221]
+2026-12-10 07:34:24,907 | INFO | Broad priority: 245 (22.1519%)
+2026-12-10 07:34:24,907 | INFO | Highest priority: 68 (6.1483%)
+2026-12-10 07:34:24,907 | INFO | Other broad priority: 177; non-priority: 861
+2026-12-10 07:34:24,907 | INFO | [PASS] S3.09.06 Final combined environmental justice quality assurance completed.
+2026-12-10 07:34:24,907 | INFO | S3.10.01 - Reporting environment validated
+2026-12-10 07:34:24,909 | INFO | S3.10.02-03 - Reporting extraction and statistics completed
+2026-12-10 07:34:24,913 | INFO | T01_Data_QA: Verified existing
+2026-12-10 07:34:24,914 | INFO | T02_Indicator_Summary: Verified existing
+2026-12-10 07:34:24,915 | INFO | T03_Vulnerability_Summary: Verified existing
+2026-12-10 07:34:24,916 | INFO | T04_Proximity_Summary: Verified existing
+2026-12-10 07:34:24,916 | INFO | T05_Bivariate_Summary: Verified existing
+2026-12-10 07:34:24,917 | INFO | T06_Priority_Summary: Verified existing
+2026-12-10 07:34:24,918 | INFO | T07_Sensitivity_Summary: Verified existing
+2026-12-10 07:34:24,918 | INFO | T08_Missing_Data: Verified existing
+2026-12-10 07:34:24,919 | INFO | [PASS] S3.10.04 - Eight CSV reports validated
+2026-12-10 07:34:26,507 | INFO | C01_Indicator_Boxplots: Regenerated
+2026-12-10 07:34:28,366 | INFO | C02_SVI_IPI: Regenerated
+2026-12-10 07:34:29,933 | INFO | C03_Bivariate: Regenerated
+2026-12-10 07:34:31,489 | INFO | C04_Priority: Regenerated
+2026-12-10 07:34:32,994 | INFO | C05_Sensitivity: Regenerated
+2026-12-10 07:34:33,075 | INFO | [PASS] S3.10.05 - Five chart PNG exports completed
+2026-12-10 07:34:33,092 | INFO | [PASS] S3.10.06-07 - Reporting output QA completed; rerun supported
+2026-12-10 07:34:33,093 | INFO | Original overwrite setting restored.
